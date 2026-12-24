@@ -6,7 +6,21 @@ The published contract code describes a fixed initial supply of one trillion SPD
 
 ## Supply snapshot
 
-At the same December 24, 2026 block, the contract reported **1,000,000,000,000 SPDG**. The dead address held **950,697,541,953.484893964915795273 SPDG** (about **95.069754%**), and the designated vault separately held **310,100,000 SPDG**. The balance outside both addresses was **48,992,358,046.515106035084204727 SPDG**. These balances are a dated snapshot. [Current verification tools](https://spacedoges.com/#transparency)
+December 24, 2026 · [Ethereum block 26,702,349](https://etherscan.io/block/26702349)
+
+| Metric | Value |
+| --- | --- |
+| Token | SpaceDoge (SPDG) |
+| Network | Ethereum (ERC-20) |
+| Decimals | 18 |
+| Transfer tax | 0% |
+| Total supply | 1,000,000,000,000 SPDG |
+| Dead address | 950,697,541,953.484893964915795273 SPDG (95.069754%) |
+| Designated vault | 310,100,000 SPDG |
+| Balance outside both addresses | 48,992,358,046.515106035084204727 SPDG |
+| [SPDG/WETH liquidity](#liquidity) | Approximately 100% of LP tokens locked through Team Finance until October 10, 2126 at 18:00 UTC |
+
+[Current verification tools](https://spacedoges.com/#transparency)
 
 ## Published transfers to the dead address
 

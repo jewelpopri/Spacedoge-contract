@@ -8,7 +8,7 @@ The published contract code describes a fixed initial supply of one trillion SPD
 
 December 24, 2026 · [Ethereum block 26,702,349](https://etherscan.io/block/26702349)
 
-| Metric | Value |
+| Metric | Value |   
 | --- | --- |
 | Token | SpaceDoge (SPDG) |
 | Network | Ethereum (ERC-20) |

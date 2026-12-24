@@ -23,6 +23,8 @@ All six receipts record a transfer to `0x000000000000000000000000000000000000dEa
 
 ## Liquidity
 
+**Correction to [the earlier README](https://github.com/jewelpopri/Spacedoge-contract/blob/7e84c5a31b05fbf853848ad054147d1a1d944f7a/README.md#L41)** — We incorrectly described the SPDG/WETH liquidity as permanently burned. The LP tokens are subject to a time lock. The six transfers above involved SPDG tokens only.
+
 At [Ethereum block 26,702,349](https://etherscan.io/block/26702349) (December 24, 2026), approximately 100% of the [SPDG/WETH LP supply](https://etherscan.io/token/0xdbd4499309da329f284050d9f103386e8001b652#balances) was recorded in Team Finance deposits 23820 and 24514. Both were unwithdrawn and showed October 10, 2126 at 18:00 UTC as the unlock time. Earlier deposit terms remain part of the historical record. [Read current lock state](https://etherscan.io/address/0xe2fe530c047f2d85298b07d9333c05737f1435fb#readProxyContract)
 
 SpaceDoge DeFi is a separate web app. The Native Wallet is under development. SPDGBASE is a distinct token on Base. Match the full contract and chain, and never disclose a private key or recovery phrase. [X](https://x.com/spacedogexyz) · [Telegram](https://t.me/joinspacedoge)

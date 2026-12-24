@@ -4,6 +4,10 @@ Ethereum ERC-20 contract `0xf46ccb9e08fb7e32eed560c87d5e583a59a43420`. The offic
 
 The published contract code describes a fixed initial supply of one trillion SPDG and contains no post-deployment mint, owner/admin functions, or transfer tax. The current contract supply and destination balances should be read from Ethereum. Transfers to the conventional dead address and designated vault do not reduce `totalSupply()`. The designated vault has no proven irrecoverability, and its holdings are reported separately. The remaining balance outside both addresses is a subtraction, not an independently established circulating supply.
 
+## Supply snapshot
+
+At the same December 24, 2026 block, the contract reported **1,000,000,000,000 SPDG**. The dead address held **950,697,541,953.484893964915795273 SPDG** (about **95.069754%**), and the designated vault separately held **310,100,000 SPDG**. The balance outside both addresses was **48,992,358,046.515106035084204727 SPDG**. These balances are a dated snapshot. [Current verification tools](https://spacedoges.com/#transparency)
+
 ## Published transfers to the dead address
 
 | Record | Ethereum receipt | SPDG |
@@ -19,6 +23,6 @@ All six receipts record a transfer to `0x000000000000000000000000000000000000dEa
 
 ## Liquidity
 
-At Ethereum block 26,695,487, approximately 100% of the [SPDG/WETH LP supply](https://etherscan.io/token/0xdbd4499309da329f284050d9f103386e8001b652#balances) was recorded in Team Finance deposits 23820 and 24514. Both were unwithdrawn and showed October 10, 2126 at 18:00 UTC as the unlock time. Earlier deposit terms remain part of the historical record. [Read current lock state](https://etherscan.io/address/0xe2fe530c047f2d85298b07d9333c05737f1435fb#readProxyContract)
+At [Ethereum block 26,702,349](https://etherscan.io/block/26702349) (December 24, 2026), approximately 100% of the [SPDG/WETH LP supply](https://etherscan.io/token/0xdbd4499309da329f284050d9f103386e8001b652#balances) was recorded in Team Finance deposits 23820 and 24514. Both were unwithdrawn and showed October 10, 2126 at 18:00 UTC as the unlock time. Earlier deposit terms remain part of the historical record. [Read current lock state](https://etherscan.io/address/0xe2fe530c047f2d85298b07d9333c05737f1435fb#readProxyContract)
 
 SpaceDoge DeFi is a separate web app. The Native Wallet is under development. SPDGBASE is a distinct token on Base. Match the full contract and chain, and never disclose a private key or recovery phrase. [X](https://x.com/spacedogexyz) · [Telegram](https://t.me/joinspacedoge)
